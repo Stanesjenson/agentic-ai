@@ -1,0 +1,6 @@
+{
+    "rules": [
+        {"file_types": [".jpg", ".jpeg", ".png"], "move_to": "~/Pictures/organized"},
+        {"file_types": [".pdf", ".docx"], "move_to": "~/Documents/organized"}
+    ]
+}
